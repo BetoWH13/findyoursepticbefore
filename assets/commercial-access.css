@@ -1,0 +1,17 @@
+/* Commercial access: opt-in pages only; no global layout changes. */
+.septic-help-card{margin:1.25rem 0;padding:1.1rem 1.25rem;border:1px solid #365126;border-radius:14px;background:#edf2e8;color:#201913;max-width:100%;overflow-wrap:anywhere}
+.septic-help-card h2{font:700 1.25rem/1.25 var(--font-body);margin:0 0 .45rem;color:#263d1c}
+.septic-help-card p{margin:.4rem 0;line-height:1.5}
+.septic-help-card .septic-call,.septic-mobile-call a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65rem 1rem;background:#365126;color:white;border-radius:8px;text-decoration:none;font-weight:700;line-height:1.3}
+.septic-help-card .septic-call:hover,.septic-mobile-call a:hover{background:#243b19;color:white}
+.septic-help-card small{display:block;margin-top:.6rem;font-size:.8rem;line-height:1.5}
+.septic-help-card a:focus-visible,.septic-mobile-call a:focus-visible{outline:3px solid #b35c2f;outline-offset:3px}
+.septic-mobile-call{display:none}
+.septic-depth-figure{margin:1.5rem 0;max-width:760px}
+.septic-depth-figure svg{width:100%;height:auto;border:1px solid #d6cbbb;border-radius:14px;background:#fffdf9}
+.septic-depth-figure figcaption{font-size:.9rem;margin-top:.65rem}
+.septic-depth-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin:1rem 0}
+.septic-depth-key div{padding:.8rem;border:1px solid #d6cbbb;border-radius:8px;background:#fffdf9}
+@media(max-width:767px){body.septic-commercial{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}.septic-mobile-call{display:flex;align-items:center;justify-content:space-between;gap:.5rem;position:fixed;bottom:0;left:0;right:0;z-index:45;background:#fffdf9;border-top:1px solid #d6cbbb;padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom,0px));box-shadow:0 -3px 15px #20191318}.septic-mobile-call span{font-size:.78rem;line-height:1.25;color:#201913}.septic-mobile-call a{font-size:.9rem;white-space:nowrap;padding:.65rem .75rem}}
+@media(max-width:350px){.septic-mobile-call span{font-size:.7rem}.septic-mobile-call a{font-size:.8rem;padding:.5rem}}
+@media print{.septic-mobile-call,.septic-help-card{display:none!important}}
